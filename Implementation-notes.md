@@ -2,7 +2,7 @@
 
 ### Decimal
 
-For floating point data the algorithm https://tc39.es/ecma262/multipage/ecmascript-data-types-and-values.html#sec-numeric-types-number-tostring is used, but with one modification; -0.0 is honored. [Anders Rundgren's JavaScript implementation][]
+For floating point data the algorithm https://tc39.es/ecma262/multipage/ecmascript-data-types-and-values.html#sec-numeric-types-number-tostring is used, but with one modification; -0.0 is honored. [[Anders Rundgren's JavaScript implementation][]]
 
 ### Hexadecimal
 
