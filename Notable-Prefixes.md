@@ -16,6 +16,8 @@ TDB: Summarize from [on-list](https://mailarchive.ietf.org/arch/browse/cbor/) di
 # Existing documents
 
 * [I-D.bormann-core-cri-diagnostic-notation](https://datatracker.ietf.org/doc/draft-bormann-core-cri-diagnostic-notation/) for `cri'http://example.com'`
+* [I-D.ietf-cbor-edn-e-ref](https://datatracker.ietf.org/doc/draft-ietf-cbor-edn-e-ref/) for e'' and ref''
+* [I-D.bormann-cbor-edn-mapkey](https://datatracker.ietf.org/doc/draft-bormann-cbor-edn-mapkey/) mapkey<<>>
 
 # Christian's list of planned prefixes for existing tags
 
