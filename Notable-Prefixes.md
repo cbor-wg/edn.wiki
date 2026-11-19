@@ -1,9 +1,17 @@
 Until the IANA registry is set up,
 and (after that) to keep track of upcoming registrations, some possible things are listed here.
 
+# Prefixes in the document
+
+* mandatory-to-implement pre-existing ones: h, b64
+* mandatory-to-implement: t1, b1, dt, ip
+* not actually prefixes but reserved: false, true, null, undefined, pragma
+* unused but reserved: b32, h32,
+* optional to implement: hash, float
+
 # Mailing list discussion
 
-TDB: Summarize from [on-list](https://mailarchive.ietf.org/arch/browse/cbor/) discussions (there was talk of raw'', hash'', float'' and nan'', at least)
+TDB: Summarize from [on-list](https://mailarchive.ietf.org/arch/browse/cbor/) discussions any that did not make it into the document (there was talk of raw'', and nan'', at least)
 
 # Existing documents
 
@@ -28,7 +36,7 @@ Would also like to have:
 * WGS84'48°N 16°E 117m' for 103([...]) (but consult with domain experts), maybe also 279
 * OID'0.1.2.3' for 110/111/112 (but no concrete plan how to express the difference between the tags; in particular, how to prefix 112 in CDN)
 * JSON<<{"a": 1}>> for 262('{"a":1}') with warning that it is lossy (similar to how <<>> is)
-* HASH'sha2:00112233' for 18300-18811
+* HASH'sha2:00112233' for 18300-18811 (as with B16: if updates are possible)
 
 Unclear whether anything should be done:
 - bigfloats
